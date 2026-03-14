@@ -1,0 +1,5 @@
+# Configurações de Login do LinkedIn
+# Insira seu e-mail e senha abaixo para a automação e não commite este arquivo real no git!
+
+linkedin.email=SEU_EMAIL_AQUI
+linkedin.password=SUA_SENHA_AQUI
